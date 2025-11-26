@@ -1,0 +1,22 @@
+No subitems found
+Computing and Internet Has add to cart btn
+Fiction Has add to cart btn
+Health Book Has add to cart btn
+[ 'Computing and Internet' ]
+[ locator('table.cart tbody tr.cart-item-row').first() ]
+[
+  'Computing and Internet',
+  'Copy of Computing and Internet EX',
+  'Fiction',
+  'Fiction EX',
+  'Health Book',
+  'Science'
+]
+[ 10 ]
+10
+10.00
+Other (Non US)
+default mail danbbbbbb28800@gmail.com
+The default value:Other (Non US)
+[ 'Credit Card' ]
+Master card

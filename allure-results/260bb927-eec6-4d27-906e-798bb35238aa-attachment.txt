@@ -1,0 +1,16 @@
+[
+  'Flavie.Gerlach65@yahoo.com',
+  'Marianne_Senger63@yahoo.com',
+  'Kenyatta.Kuhic@yahoo.com',
+  'Louvenia.Kunde4@yahoo.com',
+  'Keeley.Lebsack@hotmail.com'
+]
+{
+  email1: 'Flavie.Gerlach65@yahoo.com',
+  email2: 'Marianne_Senger63@yahoo.com',
+  email3: 'Kenyatta.Kuhic@yahoo.com',
+  email4: 'Louvenia.Kunde4@yahoo.com',
+  email5: 'Keeley.Lebsack@hotmail.com'
+}
+{"email1":"Flavie.Gerlach65@yahoo.com","email2":"Marianne_Senger63@yahoo.com","email3":"Kenyatta.Kuhic@yahoo.com","email4":"Louvenia.Kunde4@yahoo.com","email5":"Keeley.Lebsack@hotmail.com"}
+Louvenia.Kunde4@yahoo.com

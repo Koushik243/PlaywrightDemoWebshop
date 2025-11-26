@@ -1,0 +1,16 @@
+[
+  'Darrion_Schimmel62@hotmail.com',
+  'Sibyl_Konopelski@gmail.com',
+  'Katelynn.Boyer3@gmail.com',
+  'Thurman_Hilpert7@gmail.com',
+  'Magali_Marquardt@gmail.com'
+]
+{
+  email1: 'Darrion_Schimmel62@hotmail.com',
+  email2: 'Sibyl_Konopelski@gmail.com',
+  email3: 'Katelynn.Boyer3@gmail.com',
+  email4: 'Thurman_Hilpert7@gmail.com',
+  email5: 'Magali_Marquardt@gmail.com'
+}
+{"email1":"Darrion_Schimmel62@hotmail.com","email2":"Sibyl_Konopelski@gmail.com","email3":"Katelynn.Boyer3@gmail.com","email4":"Thurman_Hilpert7@gmail.com","email5":"Magali_Marquardt@gmail.com"}
+Thurman_Hilpert7@gmail.com

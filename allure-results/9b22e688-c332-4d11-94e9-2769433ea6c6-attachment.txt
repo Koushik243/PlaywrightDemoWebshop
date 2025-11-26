@@ -1,0 +1,6 @@
+$25 Virtual Gift Card
+Test email- koushik68631@gmail.com
+default mail koushik68631@gmail.com
+The default value:Other (Non US)
+[ 'Credit Card' ]
+Visa

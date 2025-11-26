@@ -1,0 +1,16 @@
+[
+  'Augusta.Wyman@gmail.com',
+  'Theodore_Schumm@gmail.com',
+  'Johan.Luettgen89@gmail.com',
+  'Lillie_Von@hotmail.com',
+  'Terence.Thompson94@yahoo.com'
+]
+{
+  email1: 'Augusta.Wyman@gmail.com',
+  email2: 'Theodore_Schumm@gmail.com',
+  email3: 'Johan.Luettgen89@gmail.com',
+  email4: 'Lillie_Von@hotmail.com',
+  email5: 'Terence.Thompson94@yahoo.com'
+}
+{"email1":"Augusta.Wyman@gmail.com","email2":"Theodore_Schumm@gmail.com","email3":"Johan.Luettgen89@gmail.com","email4":"Lillie_Von@hotmail.com","email5":"Terence.Thompson94@yahoo.com"}
+Lillie_Von@hotmail.com

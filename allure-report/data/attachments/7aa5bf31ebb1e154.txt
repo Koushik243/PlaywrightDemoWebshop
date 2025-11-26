@@ -1,0 +1,6 @@
+female
+$25 Virtual Gift Card
+Test email- Amanda.Kub10@gmail.com
+default mail Amanda.Kub10@gmail.com
+checkout page email- Lizzie40@yahoo.com
+The default value:Other (Non US)

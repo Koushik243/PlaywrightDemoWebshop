@@ -1,0 +1,15 @@
+[
+  'Helena_Buckridge97@gmail.com',
+  'Shyann.Hammes35@hotmail.com',
+  'Torrey48@gmail.com',
+  'Kaitlyn.Kub@hotmail.com',
+  'Pansy.Waelchi@yahoo.com'
+]
+{
+  email1: 'Helena_Buckridge97@gmail.com',
+  email2: 'Shyann.Hammes35@hotmail.com',
+  email3: 'Torrey48@gmail.com',
+  email4: 'Kaitlyn.Kub@hotmail.com',
+  email5: 'Pansy.Waelchi@yahoo.com'
+}
+{"email1":"Helena_Buckridge97@gmail.com","email2":"Shyann.Hammes35@hotmail.com","email3":"Torrey48@gmail.com","email4":"Kaitlyn.Kub@hotmail.com","email5":"Pansy.Waelchi@yahoo.com"}

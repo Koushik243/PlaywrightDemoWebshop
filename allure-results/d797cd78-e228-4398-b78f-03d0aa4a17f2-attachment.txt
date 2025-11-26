@@ -1,0 +1,16 @@
+No subitems found
+locator('div.product-grid').locator('div.item-box h2.product-title a').first()
+Computing and Internet
+Computing and Internet Has No Add to Cart Button
+locator('div.product-grid').locator('div.item-box h2.product-title a').nth(1)
+Copy of Computing and Internet EX
+locator('div.product-grid').locator('div.item-box h2.product-title a').nth(2)
+Fiction
+Fiction Has No Add to Cart Button
+locator('div.product-grid').locator('div.item-box h2.product-title a').nth(3)
+Fiction EX
+locator('div.product-grid').locator('div.item-box h2.product-title a').nth(4)
+Health Book
+Health Book Has No Add to Cart Button
+locator('div.product-grid').locator('div.item-box h2.product-title a').nth(5)
+Science

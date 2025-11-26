@@ -1,0 +1,4 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","19308","test","chromium","Fri Oct 10 15:01:12 IST 2025","passed","Fri Oct 10 15:01:31 IST 2025","","test.spec.ts","",""
+"","4398","has title","chromium","Fri Oct 10 14:03:38 IST 2025","failed","Fri Oct 10 14:03:43 IST 2025","","example.spec.ts","",""
+"","4540","get started link","chromium","Fri Oct 10 14:03:38 IST 2025","passed","Fri Oct 10 14:03:43 IST 2025","","example.spec.ts","",""

@@ -1,0 +1,15 @@
+[
+  'Jett57@yahoo.com',
+  'Shawn.Rempel@hotmail.com',
+  'Domenick22@yahoo.com',
+  'Florencio_Considine86@yahoo.com',
+  'Isidro.Bergstrom58@gmail.com'
+]
+{
+  email1: 'Jett57@yahoo.com',
+  email2: 'Shawn.Rempel@hotmail.com',
+  email3: 'Domenick22@yahoo.com',
+  email4: 'Florencio_Considine86@yahoo.com',
+  email5: 'Isidro.Bergstrom58@gmail.com'
+}
+{"email1":"Jett57@yahoo.com","email2":"Shawn.Rempel@hotmail.com","email3":"Domenick22@yahoo.com","email4":"Florencio_Considine86@yahoo.com","email5":"Isidro.Bergstrom58@gmail.com"}

@@ -1,0 +1,6 @@
+female
+$25 Virtual Gift Card
+Test email- Herman.Prosacco@yahoo.com
+default mail Herman.Prosacco@yahoo.com
+checkout page email- Katlyn_Little@gmail.com
+The default value:Other (Non US)

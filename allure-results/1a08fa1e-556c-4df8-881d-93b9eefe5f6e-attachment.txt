@@ -1,0 +1,16 @@
+[
+  'Dave.Keebler53@hotmail.com',
+  'Kavon18@yahoo.com',
+  'Ludie_Volkman-Wuckert69@yahoo.com',
+  'Houston81@yahoo.com',
+  'Lisa_Nikolaus@gmail.com'
+]
+{
+  email1: 'Dave.Keebler53@hotmail.com',
+  email2: 'Kavon18@yahoo.com',
+  email3: 'Ludie_Volkman-Wuckert69@yahoo.com',
+  email4: 'Houston81@yahoo.com',
+  email5: 'Lisa_Nikolaus@gmail.com'
+}
+{"email1":"Dave.Keebler53@hotmail.com","email2":"Kavon18@yahoo.com","email3":"Ludie_Volkman-Wuckert69@yahoo.com","email4":"Houston81@yahoo.com","email5":"Lisa_Nikolaus@gmail.com"}
+Houston81@yahoo.com

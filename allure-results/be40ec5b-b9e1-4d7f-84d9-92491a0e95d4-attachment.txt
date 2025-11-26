@@ -1,0 +1,6 @@
+female
+$25 Virtual Gift Card
+Test email- Serena99@hotmail.com
+default mail Serena99@hotmail.com
+checkout page email- Lura_Kling@hotmail.com
+The default value:Other (Non US)

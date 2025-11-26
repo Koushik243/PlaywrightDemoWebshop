@@ -1,0 +1,12 @@
+No subitems found
+[
+  locator('div.product-grid').locator('div.item-box h2.product-title a').first(),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(1),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(2),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(3),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(4),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(5)
+]
+Computing and Internet
+Copy of Computing and Internet EX
+Fiction

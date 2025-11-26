@@ -1,0 +1,6 @@
+male
+$25 Virtual Gift Card
+Test email- Hillary.Dibbert@yahoo.com
+default mail Hillary.Dibbert@yahoo.com
+checkout page email- Rahul.Kemmer89@hotmail.com
+The default value:Other (Non US)

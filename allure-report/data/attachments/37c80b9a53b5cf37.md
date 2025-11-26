@@ -1,0 +1,227 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - link "Tricentis Demo Web Shop" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Tricentis Demo Web Shop" [ref=e7]
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "Queenie_Yost@gmail.com" [ref=e12] [cursor=pointer]:
+            - /url: /customer/info
+        - listitem [ref=e13]:
+          - link "Log out" [ref=e14] [cursor=pointer]:
+            - /url: /logout
+        - listitem [ref=e15]:
+          - link "Shopping cart (1)" [ref=e16] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e17]: Shopping cart
+            - generic [ref=e18]: (1)
+        - listitem [ref=e19]:
+          - link "Wishlist (0)" [ref=e20] [cursor=pointer]:
+            - /url: /wishlist
+            - generic [ref=e21]: Wishlist
+            - generic [ref=e22]: (0)
+      - generic [ref=e24]:
+        - status [ref=e25]
+        - textbox [ref=e26]: Search store
+        - button "Search" [ref=e27] [cursor=pointer]
+    - list [ref=e29]:
+      - listitem [ref=e30]:
+        - link "Books" [ref=e31] [cursor=pointer]:
+          - /url: /books
+      - listitem [ref=e32]:
+        - link "Computers" [ref=e33] [cursor=pointer]:
+          - /url: /computers
+      - listitem [ref=e34]:
+        - link "Electronics" [ref=e35] [cursor=pointer]:
+          - /url: /electronics
+      - listitem [ref=e36]:
+        - link "Apparel & Shoes" [ref=e37] [cursor=pointer]:
+          - /url: /apparel-shoes
+      - listitem [ref=e38]:
+        - link "Digital downloads" [ref=e39] [cursor=pointer]:
+          - /url: /digital-downloads
+      - listitem [ref=e40]:
+        - link "Jewelry" [ref=e41] [cursor=pointer]:
+          - /url: /jewelry
+      - listitem [ref=e42]:
+        - link "Gift Cards" [ref=e43] [cursor=pointer]:
+          - /url: /gift-cards
+    - generic [ref=e45]:
+      - heading "Checkout" [level=1] [ref=e47]
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - generic [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: "1"
+            - heading "Billing address" [level=2] [ref=e53]
+            - text: .
+        - listitem [ref=e54]:
+          - generic [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: "2"
+            - heading "Payment method" [level=2] [ref=e57]
+            - text: .
+        - listitem [ref=e58]:
+          - generic [ref=e59]:
+            - generic [ref=e60]: "3"
+            - heading "Payment information" [level=2] [ref=e61]
+            - text: .
+          - generic [ref=e62]:
+            - generic [ref=e66]:
+              - table [ref=e68]:
+                - rowgroup [ref=e69]:
+                  - 'row "Select credit card: Master card" [ref=e70]':
+                    - cell "Select credit card:" [ref=e71]
+                    - cell "Master card" [ref=e72]:
+                      - combobox [ref=e73]:
+                        - option "Visa"
+                        - option "Master card" [selected]
+                        - option "Discover"
+                        - option "Amex"
+                  - row "Cardholder name:" [ref=e74]:
+                    - cell "Cardholder name:" [ref=e75]
+                    - cell [ref=e76]:
+                      - textbox "Cardholder name" [ref=e77]
+                  - row "Card number:" [ref=e78]:
+                    - cell "Card number:" [ref=e79]
+                    - cell [ref=e80]:
+                      - textbox "Card number" [ref=e81]
+                  - 'row "Expiration date: 01 / 2025" [ref=e82]':
+                    - cell "Expiration date:" [ref=e83]
+                    - cell "01 / 2025" [ref=e84]:
+                      - combobox "Expiration date" [ref=e85]:
+                        - option "01" [selected]
+                        - option "02"
+                        - option "03"
+                        - option "04"
+                        - option "05"
+                        - option "06"
+                        - option "07"
+                        - option "08"
+                        - option "09"
+                        - option "10"
+                        - option "11"
+                        - option "12"
+                      - text: /
+                      - combobox [ref=e86]:
+                        - option "2025" [selected]
+                        - option "2026"
+                        - option "2027"
+                        - option "2028"
+                        - option "2029"
+                        - option "2030"
+                        - option "2031"
+                        - option "2032"
+                        - option "2033"
+                        - option "2034"
+                        - option "2035"
+                        - option "2036"
+                        - option "2037"
+                        - option "2038"
+                        - option "2039"
+                  - 'row "Card code: 083" [ref=e87]':
+                    - cell "Card code:" [ref=e88]
+                    - cell "083" [ref=e89]:
+                      - textbox "Card code" [active] [ref=e90]: "083"
+              - list [ref=e93]:
+                - listitem [ref=e94]: Enter cardholder name
+                - listitem [ref=e95]: Wrong card number
+                - listitem [ref=e96]: Wrong card code
+            - generic [ref=e97]:
+              - paragraph [ref=e98]:
+                - link "Back" [ref=e99] [cursor=pointer]:
+                  - /url: "#"
+              - button "Continue" [ref=e100] [cursor=pointer]
+        - listitem [ref=e101]:
+          - generic [ref=e102]:
+            - generic [ref=e103]: "4"
+            - heading "Confirm order" [level=2] [ref=e104]
+            - text: .
+  - generic [ref=e105]:
+    - generic [ref=e106]:
+      - generic [ref=e107]:
+        - heading "Information" [level=3] [ref=e108]
+        - list [ref=e109]:
+          - listitem [ref=e110]:
+            - link "Sitemap" [ref=e111] [cursor=pointer]:
+              - /url: /sitemap
+          - listitem [ref=e112]:
+            - link "Shipping & Returns" [ref=e113] [cursor=pointer]:
+              - /url: /shipping-returns
+          - listitem [ref=e114]:
+            - link "Privacy Notice" [ref=e115] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=e116]:
+            - link "Conditions of Use" [ref=e117] [cursor=pointer]:
+              - /url: /conditions-of-use
+          - listitem [ref=e118]:
+            - link "About us" [ref=e119] [cursor=pointer]:
+              - /url: /about-us
+          - listitem [ref=e120]:
+            - link "Contact us" [ref=e121] [cursor=pointer]:
+              - /url: /contactus
+      - generic [ref=e122]:
+        - heading "Customer service" [level=3] [ref=e123]
+        - list [ref=e124]:
+          - listitem [ref=e125]:
+            - link "Search" [ref=e126] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=e127]:
+            - link "News" [ref=e128] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=e129]:
+            - link "Blog" [ref=e130] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e131]:
+            - link "Recently viewed products" [ref=e132] [cursor=pointer]:
+              - /url: /recentlyviewedproducts
+          - listitem [ref=e133]:
+            - link "Compare products list" [ref=e134] [cursor=pointer]:
+              - /url: /compareproducts
+          - listitem [ref=e135]:
+            - link "New products" [ref=e136] [cursor=pointer]:
+              - /url: /newproducts
+      - generic [ref=e137]:
+        - heading "My account" [level=3] [ref=e138]
+        - list [ref=e139]:
+          - listitem [ref=e140]:
+            - link "My account" [ref=e141] [cursor=pointer]:
+              - /url: /customer/info
+          - listitem [ref=e142]:
+            - link "Orders" [ref=e143] [cursor=pointer]:
+              - /url: /customer/orders
+          - listitem [ref=e144]:
+            - link "Addresses" [ref=e145] [cursor=pointer]:
+              - /url: /customer/addresses
+          - listitem [ref=e146]:
+            - link "Shopping cart" [ref=e147] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=e148]:
+            - link "Wishlist" [ref=e149] [cursor=pointer]:
+              - /url: /wishlist
+      - generic [ref=e150]:
+        - heading "Follow us" [level=3] [ref=e151]
+        - list [ref=e152]:
+          - listitem [ref=e153]:
+            - link "Facebook" [ref=e154] [cursor=pointer]:
+              - /url: http://www.facebook.com/nopCommerce
+          - listitem [ref=e155]:
+            - link "Twitter" [ref=e156] [cursor=pointer]:
+              - /url: https://twitter.com/nopCommerce
+          - listitem [ref=e157]:
+            - link "RSS" [ref=e158] [cursor=pointer]:
+              - /url: /news/rss/1
+          - listitem [ref=e159]:
+            - link "YouTube" [ref=e160] [cursor=pointer]:
+              - /url: http://www.youtube.com/user/nopCommerce
+          - listitem [ref=e161]:
+            - link "Google+" [ref=e162] [cursor=pointer]:
+              - /url: https://plus.google.com/+nopcommerce
+    - generic [ref=e163]:
+      - text: Powered by
+      - link "nopCommerce" [ref=e164] [cursor=pointer]:
+        - /url: http://www.nopcommerce.com/
+    - generic [ref=e165]: Copyright © 2025 Tricentis Demo Web Shop. All rights reserved.
+```

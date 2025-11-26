@@ -1,0 +1,16 @@
+[
+  'Adella_Botsford80@yahoo.com',
+  'Samir_Witting@yahoo.com',
+  'Ashlee_Kohler@hotmail.com',
+  'Julius.Hand14@hotmail.com',
+  'Micah3@hotmail.com'
+]
+{
+  email1: 'Adella_Botsford80@yahoo.com',
+  email2: 'Samir_Witting@yahoo.com',
+  email3: 'Ashlee_Kohler@hotmail.com',
+  email4: 'Julius.Hand14@hotmail.com',
+  email5: 'Micah3@hotmail.com'
+}
+{"email1":"Adella_Botsford80@yahoo.com","email2":"Samir_Witting@yahoo.com","email3":"Ashlee_Kohler@hotmail.com","email4":"Julius.Hand14@hotmail.com","email5":"Micah3@hotmail.com"}
+Julius.Hand14@hotmail.com

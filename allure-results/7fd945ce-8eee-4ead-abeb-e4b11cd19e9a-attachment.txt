@@ -1,0 +1,6 @@
+female
+$25 Virtual Gift Card
+Test email- Hector_Johnston@gmail.com
+default mail Hector_Johnston@gmail.com
+checkout page email- Danny_Crona@yahoo.com
+The default value:Other (Non US)

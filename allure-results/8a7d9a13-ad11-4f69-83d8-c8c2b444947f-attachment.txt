@@ -1,0 +1,6 @@
+female
+$25 Virtual Gift Card
+Test email- Audra.Abbott@hotmail.com
+default mail Audra.Abbott@hotmail.com
+checkout page email- Larry1@gmail.com
+The default value:Other (Non US)

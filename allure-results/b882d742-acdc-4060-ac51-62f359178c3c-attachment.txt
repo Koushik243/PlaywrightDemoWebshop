@@ -1,0 +1,16 @@
+[
+  'Sonia_Wisozk@yahoo.com',
+  'Cleo_MacGyver65@hotmail.com',
+  'Eva_Hills21@gmail.com',
+  'Rebecca6@yahoo.com',
+  'Tomas.Welch@yahoo.com'
+]
+{
+  email1: 'Sonia_Wisozk@yahoo.com',
+  email2: 'Cleo_MacGyver65@hotmail.com',
+  email3: 'Eva_Hills21@gmail.com',
+  email4: 'Rebecca6@yahoo.com',
+  email5: 'Tomas.Welch@yahoo.com'
+}
+{"email1":"Sonia_Wisozk@yahoo.com","email2":"Cleo_MacGyver65@hotmail.com","email3":"Eva_Hills21@gmail.com","email4":"Rebecca6@yahoo.com","email5":"Tomas.Welch@yahoo.com"}
+Rebecca6@yahoo.com

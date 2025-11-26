@@ -1,0 +1,32 @@
+No subitems found
+Computing and Internet Has add to cart btn
+(0)
+0
+(0)
+0
+Fiction Has add to cart btn
+(0)
+0
+(0)
+0
+Health Book Has add to cart btn
+(0)
+0
+(0)
+0
+[ locator('table.cart tbody tr.cart-item-row').first() ]
+[
+  'Computing and Internet',
+  'Copy of Computing and Internet EX',
+  'Fiction',
+  'Fiction EX',
+  'Health Book',
+  'Science'
+]
+[ 60 ]
+60
+60.00
+Other (Non US)
+default mail danbbbbbb82573@gmail.com
+The default value:Other (Non US)
+[ 'Cash On Delivery (COD) (7.00)', 'Credit Card' ]

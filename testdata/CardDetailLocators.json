@@ -1,0 +1,9 @@
+{
+	"SelectCardType": "select#CreditCardType",
+	"cardholderName": "input#CardholderName",
+	"Cardnum": "#CardNumber",
+	"expiryMonth": "select#ExpireMonth",
+	"expiryYear": "select#ExpireYear",
+	"CVV": "#CardCode",
+	"Puchaseorder": "#PurchaseOrderNumber"
+}

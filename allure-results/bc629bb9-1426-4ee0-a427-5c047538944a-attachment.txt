@@ -1,0 +1,16 @@
+[
+  'Roxane_Labadie@gmail.com',
+  'Gretchen48@yahoo.com',
+  'Scottie.Schuppe75@hotmail.com',
+  'Harry99@hotmail.com',
+  'Ewald72@yahoo.com'
+]
+{
+  email1: 'Roxane_Labadie@gmail.com',
+  email2: 'Gretchen48@yahoo.com',
+  email3: 'Scottie.Schuppe75@hotmail.com',
+  email4: 'Harry99@hotmail.com',
+  email5: 'Ewald72@yahoo.com'
+}
+{"email1":"Roxane_Labadie@gmail.com","email2":"Gretchen48@yahoo.com","email3":"Scottie.Schuppe75@hotmail.com","email4":"Harry99@hotmail.com","email5":"Ewald72@yahoo.com"}
+Harry99@hotmail.com

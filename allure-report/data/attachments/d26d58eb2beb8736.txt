@@ -1,0 +1,15 @@
+[
+  'Fatima79@gmail.com',
+  'Blair_Schowalter11@hotmail.com',
+  'Bruce_Balistreri13@hotmail.com',
+  'Casey.Schmitt98@hotmail.com',
+  'Celine.Moen@hotmail.com'
+]
+{
+  email1: 'Fatima79@gmail.com',
+  email2: 'Blair_Schowalter11@hotmail.com',
+  email3: 'Bruce_Balistreri13@hotmail.com',
+  email4: 'Casey.Schmitt98@hotmail.com',
+  email5: 'Celine.Moen@hotmail.com'
+}
+{"email1":"Fatima79@gmail.com","email2":"Blair_Schowalter11@hotmail.com","email3":"Bruce_Balistreri13@hotmail.com","email4":"Casey.Schmitt98@hotmail.com","email5":"Celine.Moen@hotmail.com"}

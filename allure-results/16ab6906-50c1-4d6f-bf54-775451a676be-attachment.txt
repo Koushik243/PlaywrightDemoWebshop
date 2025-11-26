@@ -1,0 +1,6 @@
+female
+$25 Virtual Gift Card
+Test email- Alison_Bogisich@gmail.com
+default mail Alison_Bogisich@gmail.com
+checkout page email- Tyrel_Morar@hotmail.com
+The default value:Other (Non US)

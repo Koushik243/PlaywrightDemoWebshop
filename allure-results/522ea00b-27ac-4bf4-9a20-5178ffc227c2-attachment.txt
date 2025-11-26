@@ -1,0 +1,11 @@
+No subitems found
+Computing and Internet Has add to cart btn
+[ locator('table.cart tbody tr.cart-item-row').first() ]
+[ 'Computing and Internet' ]
+[ 50 ]
+50
+50.00
+Other (Non US)
+default mail danbbbbbb48893@gmail.com
+The default value:Other (Non US)
+[ 'Check / Money Order (5.00)' ]

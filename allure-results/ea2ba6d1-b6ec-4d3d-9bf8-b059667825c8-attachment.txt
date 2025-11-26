@@ -1,0 +1,17 @@
+No subitems found
+[
+  locator('div.product-grid').locator('div.item-box h2.product-title a').first(),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(1),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(2),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(3),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(4),
+  locator('div.product-grid').locator('div.item-box h2.product-title a').nth(5)
+]
+Computing and Internet
+locator('div.product-grid').locator('div.item-box div.add-info div.buttons input[type=\'button\']').first()
+Copy of Computing and Internet EX
+Fiction
+locator('div.product-grid').locator('div.item-box div.add-info div.buttons input[type=\'button\']').nth(2)
+Fiction EX
+Health Book
+locator('div.product-grid').locator('div.item-box div.add-info div.buttons input[type=\'button\']').nth(4)

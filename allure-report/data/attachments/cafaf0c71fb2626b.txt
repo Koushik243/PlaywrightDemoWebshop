@@ -1,0 +1,7 @@
+{
+  "email1": "Mavis92@gmail.com",
+  "email2": "Sage_Erdman43@gmail.com",
+  "email3": "Monty39@gmail.com",
+  "email4": "Vaughn81@gmail.com",
+  "email5": "Pansy49@gmail.com"
+}

@@ -1,0 +1,19 @@
+{
+  "devDependencies": {
+    "@playwright/test": "^1.56.0",
+    "@types/node": "^24.7.1",
+    "allure-playwright": "^3.4.1"
+  },
+  "scripts": 
+  {
+      "test": "npx playwright test tests/test.spec.ts --headed",
+      "test1": "npx playwright test tests/test1.spec.ts --headed && allure generate ./allure-results --clean && allure open ./allure-report",
+      "test2": "npx playwright test tests/test2.spec.ts --headed && allure generate ./allure-results --clean && allure open ./allure-report",
+      "allure:generate": "allure generate ./allure-results --clean",
+      "allure:open": "allure open ./allure-report",
+      "test:report": "npx playwright test && allure generate ./allure-results --clean && allure open ./allure-report"
+  },
+  "dependencies": {
+    "@faker-js/faker": "^10.0.0"
+  }
+}

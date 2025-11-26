@@ -1,0 +1,16 @@
+[
+  'Jaunita_Rutherford49@hotmail.com',
+  'Viviane_Grant@gmail.com',
+  'Adrian3@yahoo.com',
+  'Alfreda.Gottlieb75@hotmail.com',
+  'Krista_Deckow74@gmail.com'
+]
+{
+  email1: 'Jaunita_Rutherford49@hotmail.com',
+  email2: 'Viviane_Grant@gmail.com',
+  email3: 'Adrian3@yahoo.com',
+  email4: 'Alfreda.Gottlieb75@hotmail.com',
+  email5: 'Krista_Deckow74@gmail.com'
+}
+{"email1":"Jaunita_Rutherford49@hotmail.com","email2":"Viviane_Grant@gmail.com","email3":"Adrian3@yahoo.com","email4":"Alfreda.Gottlieb75@hotmail.com","email5":"Krista_Deckow74@gmail.com"}
+Alfreda.Gottlieb75@hotmail.com

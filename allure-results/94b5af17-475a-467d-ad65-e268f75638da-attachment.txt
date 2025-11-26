@@ -1,0 +1,15 @@
+No subitems found
+Computing and Internet Has add to cart btn
+Copy of Computing and Internet EX Has no add to cart btn
+Fiction Has add to cart btn
+Fiction EX Has no add to cart btn
+Health Book Has add to cart btn
+Science Has no add to cart btn
+60.00
+60
+Other (Non US)
+default mail danbr@gmail.com
+checkout page email- danbr@gmail.com
+The default value:Other (Non US)
+[ 'Check / Money Order (5.00)' ]
+Check / Money Order (5.00)

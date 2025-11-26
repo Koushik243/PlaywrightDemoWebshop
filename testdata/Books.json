@@ -1,0 +1,10 @@
+{
+
+    "productSelection" : "books",
+    "booksToBeAddArray": [
+        "Computing and Internet",
+        "Fiction",
+        "Health Book"
+    ]
+
+}

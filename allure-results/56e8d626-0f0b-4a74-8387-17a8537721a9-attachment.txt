@@ -1,0 +1,15 @@
+[
+  'Alessandra_Bernier0@yahoo.com',
+  'Pansy_Walsh62@hotmail.com',
+  'Parker_Walker17@gmail.com',
+  'Libby_Bergstrom@gmail.com',
+  'Lucienne_Lubowitz48@gmail.com'
+]
+{
+  email1: 'Alessandra_Bernier0@yahoo.com',
+  email2: 'Pansy_Walsh62@hotmail.com',
+  email3: 'Parker_Walker17@gmail.com',
+  email4: 'Libby_Bergstrom@gmail.com',
+  email5: 'Lucienne_Lubowitz48@gmail.com'
+}
+{"email1":"Alessandra_Bernier0@yahoo.com","email2":"Pansy_Walsh62@hotmail.com","email3":"Parker_Walker17@gmail.com","email4":"Libby_Bergstrom@gmail.com","email5":"Lucienne_Lubowitz48@gmail.com"}

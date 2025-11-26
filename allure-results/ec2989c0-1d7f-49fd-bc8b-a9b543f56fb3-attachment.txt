@@ -1,0 +1,16 @@
+[
+  'Ludie87@hotmail.com',
+  'Alexzander_Funk@gmail.com',
+  'Ashton.Kling59@gmail.com',
+  'Ernestine.Schowalter@gmail.com',
+  'Dimitri83@yahoo.com'
+]
+{
+  email1: 'Ludie87@hotmail.com',
+  email2: 'Alexzander_Funk@gmail.com',
+  email3: 'Ashton.Kling59@gmail.com',
+  email4: 'Ernestine.Schowalter@gmail.com',
+  email5: 'Dimitri83@yahoo.com'
+}
+{"email1":"Ludie87@hotmail.com","email2":"Alexzander_Funk@gmail.com","email3":"Ashton.Kling59@gmail.com","email4":"Ernestine.Schowalter@gmail.com","email5":"Dimitri83@yahoo.com"}
+Ernestine.Schowalter@gmail.com

@@ -1,0 +1,6 @@
+female
+$25 Virtual Gift Card
+Test email- Cornelius.Parker@yahoo.com
+default mail Cornelius.Parker@yahoo.com
+checkout page email- Isabel.Abernathy@gmail.com
+The default value:Other (Non US)

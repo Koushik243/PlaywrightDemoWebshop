@@ -1,0 +1,7 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","28944","test3","chromium","Fri Oct 17 17:01:43 IST 2025","passed","Fri Oct 17 17:02:11 IST 2025","","test2.spec.ts","",""
+"","26691","test2","chromium","Mon Oct 27 16:21:00 IST 2025","passed","Mon Oct 27 16:21:27 IST 2025","","test2.spec.ts","",""
+"","3756","confirm Order","chromium","Wed Oct 22 13:56:45 IST 2025","failed","Wed Oct 22 13:56:49 IST 2025","Complete Process","test1.spec.ts","",""
+"","27708","test1","chromium","Wed Oct 22 13:56:17 IST 2025","passed","Wed Oct 22 13:56:45 IST 2025","Complete Process","test1.spec.ts","",""
+"","30832","test1","chromium","Mon Oct 27 16:18:53 IST 2025","passed","Mon Oct 27 16:19:24 IST 2025","","test1.spec.ts","",""
+"","44797","test","chromium","Wed Oct 22 13:39:57 IST 2025","broken","Wed Oct 22 13:40:42 IST 2025","","test.spec.ts","",""

@@ -1,0 +1,6 @@
+male
+$25 Virtual Gift Card
+Test email- Roger24@gmail.com
+default mail Roger24@gmail.com
+checkout page email- Gonzalo60@hotmail.com
+The default value:Other (Non US)

@@ -1,0 +1,245 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - link "Tricentis Demo Web Shop" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Tricentis Demo Web Shop" [ref=e7]
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "danbm@gmail.com" [ref=e12] [cursor=pointer]:
+            - /url: /customer/info
+        - listitem [ref=e13]:
+          - link "Log out" [ref=e14] [cursor=pointer]:
+            - /url: /logout
+        - listitem [ref=e15]:
+          - link "Shopping cart (6)" [ref=e16] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e17]: Shopping cart
+            - generic [ref=e18]: (6)
+        - listitem [ref=e19]:
+          - link "Wishlist (0)" [ref=e20] [cursor=pointer]:
+            - /url: /wishlist
+            - generic [ref=e21]: Wishlist
+            - generic [ref=e22]: (0)
+      - generic [ref=e24]:
+        - status [ref=e25]
+        - textbox [ref=e26]: Search store
+        - button "Search" [ref=e27] [cursor=pointer]
+    - list [ref=e29]:
+      - listitem [ref=e30]:
+        - link "Books" [ref=e31] [cursor=pointer]:
+          - /url: /books
+      - listitem [ref=e32]:
+        - link "Computers" [ref=e33] [cursor=pointer]:
+          - /url: /computers
+      - listitem [ref=e34]:
+        - link "Electronics" [ref=e35] [cursor=pointer]:
+          - /url: /electronics
+      - listitem [ref=e36]:
+        - link "Apparel & Shoes" [ref=e37] [cursor=pointer]:
+          - /url: /apparel-shoes
+      - listitem [ref=e38]:
+        - link "Digital downloads" [ref=e39] [cursor=pointer]:
+          - /url: /digital-downloads
+      - listitem [ref=e40]:
+        - link "Jewelry" [ref=e41] [cursor=pointer]:
+          - /url: /jewelry
+      - listitem [ref=e42]:
+        - link "Gift Cards" [ref=e43] [cursor=pointer]:
+          - /url: /gift-cards
+    - generic [ref=e45]:
+      - heading "Checkout" [level=1] [ref=e47]
+      - list [ref=e49]:
+        - listitem [ref=e50]:
+          - generic [ref=e51] [cursor=pointer]:
+            - generic [ref=e52]: "1"
+            - heading "Billing address" [level=2] [ref=e53]
+            - text: .
+        - listitem [ref=e54]:
+          - generic [ref=e55] [cursor=pointer]:
+            - generic [ref=e56]: "2"
+            - heading "Shipping address" [level=2] [ref=e57]
+            - text: .
+        - listitem [ref=e58]:
+          - generic [ref=e59]:
+            - generic [ref=e60]: "3"
+            - heading "Shipping method" [level=2] [ref=e61]
+            - text: .
+        - listitem [ref=e62]:
+          - generic [ref=e63] [cursor=pointer]:
+            - generic [ref=e64]: "4"
+            - heading "Payment method" [level=2] [ref=e65]
+            - text: .
+        - listitem [ref=e66]:
+          - generic [ref=e67] [cursor=pointer]:
+            - generic [ref=e68]: "5"
+            - heading "Payment information" [level=2] [ref=e69]
+            - text: .
+        - listitem [ref=e70]:
+          - generic [ref=e71]:
+            - generic [ref=e72]: "6"
+            - heading "Confirm order" [level=2] [ref=e73]
+            - text: .
+          - generic [ref=e74]:
+            - generic [ref=e79]:
+              - generic [ref=e80]:
+                - list [ref=e81]:
+                  - listitem [ref=e82]:
+                    - strong [ref=e83]: Billing Address
+                  - listitem [ref=e84]: Billy Bordan
+                  - listitem [ref=e85]: "Email: danbm@gmail.com"
+                  - listitem [ref=e86]: "Phone: 7894561230"
+                  - listitem [ref=e87]: "Fax: QT123Z"
+                  - listitem [ref=e88]: Kanini
+                  - listitem [ref=e89]: 14-127,shopstreet
+                  - listitem [ref=e90]: 14-127,shopstreet
+                  - listitem [ref=e91]: Puttur , 517583
+                  - listitem [ref=e92]: India
+                  - listitem [ref=e93]:
+                    - strong [ref=e94]: Payment Method
+                  - listitem [ref=e95]: Credit Card
+                - list [ref=e96]:
+                  - listitem [ref=e97]:
+                    - strong [ref=e98]: Shipping Method
+                  - listitem [ref=e99]: In-Store Pickup
+              - generic [ref=e100]:
+                - table [ref=e101]:
+                  - rowgroup [ref=e108]:
+                    - row "Product(s) Price Qty. Total" [ref=e109]:
+                      - cell [ref=e110]
+                      - cell "Product(s)" [ref=e111]
+                      - cell "Price" [ref=e112]
+                      - cell "Qty." [ref=e113]
+                      - cell "Total" [ref=e114]
+                  - rowgroup [ref=e115]:
+                    - row "Picture of Computing and Internet Computing and Internet 10.00 2 20.00" [ref=e116]:
+                      - cell "Picture of Computing and Internet" [ref=e117]:
+                        - img "Picture of Computing and Internet" [ref=e118]
+                      - cell "Computing and Internet" [ref=e119]:
+                        - link "Computing and Internet" [ref=e120] [cursor=pointer]:
+                          - /url: /computing-and-internet
+                      - cell "10.00" [ref=e121]
+                      - cell "2" [ref=e122]
+                      - cell "20.00" [ref=e123]
+                    - row "Picture of Health Book Health Book 10.00 4 40.00" [ref=e124]:
+                      - cell "Picture of Health Book" [ref=e125]:
+                        - img "Picture of Health Book" [ref=e126]
+                      - cell "Health Book" [ref=e127]:
+                        - link "Health Book" [ref=e128] [cursor=pointer]:
+                          - /url: /health
+                      - cell "10.00" [ref=e129]
+                      - cell "4" [ref=e130]
+                      - cell "40.00" [ref=e131]
+                - table [ref=e137]:
+                  - rowgroup [ref=e138]:
+                    - 'row "Sub-Total: 60.00" [ref=e139]':
+                      - cell "Sub-Total:" [ref=e140]
+                      - cell "60.00" [ref=e141]:
+                        - generic [ref=e142]: "60.00"
+                    - 'row "Shipping: (In-Store Pickup) 0.00" [ref=e143]':
+                      - 'cell "Shipping: (In-Store Pickup)" [ref=e144]'
+                      - cell "0.00" [ref=e145]:
+                        - generic [ref=e146]: "0.00"
+                    - 'row "Tax: 0.00" [ref=e147]':
+                      - cell "Tax:" [ref=e148]
+                      - cell "0.00" [ref=e149]:
+                        - generic [ref=e150]: "0.00"
+                    - 'row "Total: 60.00" [ref=e151]':
+                      - cell "Total:" [ref=e152]
+                      - cell "60.00" [ref=e153]:
+                        - strong [ref=e156]: "60.00"
+            - generic [ref=e157]:
+              - paragraph [ref=e158]:
+                - link "Back" [ref=e159] [cursor=pointer]:
+                  - /url: "#"
+              - button "Confirm" [disabled] [ref=e160] [cursor=pointer]
+              - text: Submitting order information...
+  - generic [ref=e161]:
+    - generic [ref=e162]:
+      - generic [ref=e163]:
+        - heading "Information" [level=3] [ref=e164]
+        - list [ref=e165]:
+          - listitem [ref=e166]:
+            - link "Sitemap" [ref=e167] [cursor=pointer]:
+              - /url: /sitemap
+          - listitem [ref=e168]:
+            - link "Shipping & Returns" [ref=e169] [cursor=pointer]:
+              - /url: /shipping-returns
+          - listitem [ref=e170]:
+            - link "Privacy Notice" [ref=e171] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=e172]:
+            - link "Conditions of Use" [ref=e173] [cursor=pointer]:
+              - /url: /conditions-of-use
+          - listitem [ref=e174]:
+            - link "About us" [ref=e175] [cursor=pointer]:
+              - /url: /about-us
+          - listitem [ref=e176]:
+            - link "Contact us" [ref=e177] [cursor=pointer]:
+              - /url: /contactus
+      - generic [ref=e178]:
+        - heading "Customer service" [level=3] [ref=e179]
+        - list [ref=e180]:
+          - listitem [ref=e181]:
+            - link "Search" [ref=e182] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=e183]:
+            - link "News" [ref=e184] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=e185]:
+            - link "Blog" [ref=e186] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e187]:
+            - link "Recently viewed products" [ref=e188] [cursor=pointer]:
+              - /url: /recentlyviewedproducts
+          - listitem [ref=e189]:
+            - link "Compare products list" [ref=e190] [cursor=pointer]:
+              - /url: /compareproducts
+          - listitem [ref=e191]:
+            - link "New products" [ref=e192] [cursor=pointer]:
+              - /url: /newproducts
+      - generic [ref=e193]:
+        - heading "My account" [level=3] [ref=e194]
+        - list [ref=e195]:
+          - listitem [ref=e196]:
+            - link "My account" [ref=e197] [cursor=pointer]:
+              - /url: /customer/info
+          - listitem [ref=e198]:
+            - link "Orders" [ref=e199] [cursor=pointer]:
+              - /url: /customer/orders
+          - listitem [ref=e200]:
+            - link "Addresses" [ref=e201] [cursor=pointer]:
+              - /url: /customer/addresses
+          - listitem [ref=e202]:
+            - link "Shopping cart" [ref=e203] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=e204]:
+            - link "Wishlist" [ref=e205] [cursor=pointer]:
+              - /url: /wishlist
+      - generic [ref=e206]:
+        - heading "Follow us" [level=3] [ref=e207]
+        - list [ref=e208]:
+          - listitem [ref=e209]:
+            - link "Facebook" [ref=e210] [cursor=pointer]:
+              - /url: http://www.facebook.com/nopCommerce
+          - listitem [ref=e211]:
+            - link "Twitter" [ref=e212] [cursor=pointer]:
+              - /url: https://twitter.com/nopCommerce
+          - listitem [ref=e213]:
+            - link "RSS" [ref=e214] [cursor=pointer]:
+              - /url: /news/rss/1
+          - listitem [ref=e215]:
+            - link "YouTube" [ref=e216] [cursor=pointer]:
+              - /url: http://www.youtube.com/user/nopCommerce
+          - listitem [ref=e217]:
+            - link "Google+" [ref=e218] [cursor=pointer]:
+              - /url: https://plus.google.com/+nopcommerce
+    - generic [ref=e219]:
+      - text: Powered by
+      - link "nopCommerce" [ref=e220] [cursor=pointer]:
+        - /url: http://www.nopcommerce.com/
+    - generic [ref=e221]: Copyright © 2025 Tricentis Demo Web Shop. All rights reserved.
+```

@@ -1,0 +1,4 @@
+No subitems found
+locator('div.product-grid').locator('div.item-box div.add-info div.buttons input[type=\'button\']').first()
+locator('div.product-grid').locator('div.item-box div.add-info div.buttons input[type=\'button\']').nth(2)
+locator('div.product-grid').locator('div.item-box div.add-info div.buttons input[type=\'button\']').nth(4)

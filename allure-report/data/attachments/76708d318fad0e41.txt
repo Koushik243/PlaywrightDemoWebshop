@@ -1,0 +1,6 @@
+male
+$25 Virtual Gift Card
+Test email- Naomi19@yahoo.com
+default mail Naomi19@yahoo.com
+checkout page email- Pablo.McGlynn@gmail.com
+The default value:Other (Non US)

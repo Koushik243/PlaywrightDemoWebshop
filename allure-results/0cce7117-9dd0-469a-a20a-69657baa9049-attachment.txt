@@ -1,0 +1,6 @@
+male
+$25 Virtual Gift Card
+Test email- Jayne.Kuhn@yahoo.com
+default mail Jayne.Kuhn@yahoo.com
+checkout page email- Jonas_Brown27@hotmail.com
+The default value:Other (Non US)

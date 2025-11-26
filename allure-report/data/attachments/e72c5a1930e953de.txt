@@ -1,0 +1,15 @@
+[
+  'Alf94@yahoo.com',
+  'Milo.Ryan@yahoo.com',
+  'Preston37@hotmail.com',
+  'Louisa_Watsica85@hotmail.com',
+  'Judson.Funk54@yahoo.com'
+]
+{
+  email1: 'Alf94@yahoo.com',
+  email2: 'Milo.Ryan@yahoo.com',
+  email3: 'Preston37@hotmail.com',
+  email4: 'Louisa_Watsica85@hotmail.com',
+  email5: 'Judson.Funk54@yahoo.com'
+}
+{"email1":"Alf94@yahoo.com","email2":"Milo.Ryan@yahoo.com","email3":"Preston37@hotmail.com","email4":"Louisa_Watsica85@hotmail.com","email5":"Judson.Funk54@yahoo.com"}

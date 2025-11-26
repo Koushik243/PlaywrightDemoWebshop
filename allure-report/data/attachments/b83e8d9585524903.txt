@@ -1,0 +1,8 @@
+[
+  'Renee_Kiehn29@yahoo.com',
+  'Melvina.Orn@yahoo.com',
+  'Norma.Nitzsche@hotmail.com',
+  'Favian_West@yahoo.com',
+  'Naomie.Considine@gmail.com',
+  'Jerald_Rath91@hotmail.com'
+]

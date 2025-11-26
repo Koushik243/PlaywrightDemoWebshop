@@ -1,0 +1,16 @@
+[
+  'Ora61@yahoo.com',
+  'Leann.Parisian@hotmail.com',
+  'Estrella6@hotmail.com',
+  'Raoul67@hotmail.com',
+  'Selena73@gmail.com'
+]
+{
+  email1: 'Ora61@yahoo.com',
+  email2: 'Leann.Parisian@hotmail.com',
+  email3: 'Estrella6@hotmail.com',
+  email4: 'Raoul67@hotmail.com',
+  email5: 'Selena73@gmail.com'
+}
+{"email1":"Ora61@yahoo.com","email2":"Leann.Parisian@hotmail.com","email3":"Estrella6@hotmail.com","email4":"Raoul67@hotmail.com","email5":"Selena73@gmail.com"}
+undefined

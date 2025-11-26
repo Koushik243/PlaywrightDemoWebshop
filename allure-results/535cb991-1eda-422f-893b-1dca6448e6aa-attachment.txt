@@ -1,0 +1,16 @@
+[
+  'Alanna_Murray51@gmail.com',
+  'Carleton.Thiel50@gmail.com',
+  'Ted_Mueller65@yahoo.com',
+  'Nelda.Pfannerstill8@yahoo.com',
+  'Kristian_Crist@yahoo.com'
+]
+{
+  email1: 'Alanna_Murray51@gmail.com',
+  email2: 'Carleton.Thiel50@gmail.com',
+  email3: 'Ted_Mueller65@yahoo.com',
+  email4: 'Nelda.Pfannerstill8@yahoo.com',
+  email5: 'Kristian_Crist@yahoo.com'
+}
+{"email1":"Alanna_Murray51@gmail.com","email2":"Carleton.Thiel50@gmail.com","email3":"Ted_Mueller65@yahoo.com","email4":"Nelda.Pfannerstill8@yahoo.com","email5":"Kristian_Crist@yahoo.com"}
+Nelda.Pfannerstill8@yahoo.com

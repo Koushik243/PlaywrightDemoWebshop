@@ -1,0 +1,16 @@
+[
+  'Sydnee.Jones@hotmail.com',
+  'Melody75@yahoo.com',
+  'Maymie_Bradtke93@hotmail.com',
+  'Ibrahim.Wunsch@hotmail.com',
+  'Jade.Gusikowski-Gutkowski@yahoo.com'
+]
+{
+  email1: 'Sydnee.Jones@hotmail.com',
+  email2: 'Melody75@yahoo.com',
+  email3: 'Maymie_Bradtke93@hotmail.com',
+  email4: 'Ibrahim.Wunsch@hotmail.com',
+  email5: 'Jade.Gusikowski-Gutkowski@yahoo.com'
+}
+{"email1":"Sydnee.Jones@hotmail.com","email2":"Melody75@yahoo.com","email3":"Maymie_Bradtke93@hotmail.com","email4":"Ibrahim.Wunsch@hotmail.com","email5":"Jade.Gusikowski-Gutkowski@yahoo.com"}
+Ibrahim.Wunsch@hotmail.com

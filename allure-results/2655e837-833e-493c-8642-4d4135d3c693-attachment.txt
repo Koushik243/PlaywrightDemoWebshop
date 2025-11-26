@@ -1,0 +1,8 @@
+{
+  "email1": "Lori_Mann@yahoo.com",
+  "email2": "Timmy_Upton@hotmail.com",
+  "email3": "Sophie.Ledner@yahoo.com",
+  "email4": "Eddie.Koepp53@gmail.com",
+  "email5": "Clinton93@hotmail.com",
+  "email6": "Bret51@hotmail.com"
+}

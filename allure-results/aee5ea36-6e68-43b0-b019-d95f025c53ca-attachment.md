@@ -1,0 +1,470 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - link "Tricentis Demo Web Shop" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Tricentis Demo Web Shop" [ref=e7]
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "danbbbbbbc@gmail.com" [ref=e12] [cursor=pointer]:
+            - /url: /customer/info
+        - listitem [ref=e13]:
+          - link "Log out" [ref=e14] [cursor=pointer]:
+            - /url: /logout
+        - listitem [ref=e15]:
+          - link "Shopping cart (6)" [ref=e16] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e17]: Shopping cart
+            - generic [ref=e18]: (6)
+        - listitem [ref=e19]:
+          - link "Wishlist (0)" [ref=e20] [cursor=pointer]:
+            - /url: /wishlist
+            - generic [ref=e21]: Wishlist
+            - generic [ref=e22]: (0)
+      - generic [ref=e24]:
+        - status [ref=e25]
+        - textbox [ref=e26]: Search store
+        - button "Search" [ref=e27] [cursor=pointer]
+    - list [ref=e29]:
+      - listitem [ref=e30]:
+        - link "Books" [ref=e31] [cursor=pointer]:
+          - /url: /books
+      - listitem [ref=e32]:
+        - link "Computers" [ref=e33] [cursor=pointer]:
+          - /url: /computers
+      - listitem [ref=e34]:
+        - link "Electronics" [ref=e35] [cursor=pointer]:
+          - /url: /electronics
+      - listitem [ref=e36]:
+        - link "Apparel & Shoes" [ref=e37] [cursor=pointer]:
+          - /url: /apparel-shoes
+      - listitem [ref=e38]:
+        - link "Digital downloads" [ref=e39] [cursor=pointer]:
+          - /url: /digital-downloads
+      - listitem [ref=e40]:
+        - link "Jewelry" [ref=e41] [cursor=pointer]:
+          - /url: /jewelry
+      - listitem [ref=e42]:
+        - link "Gift Cards" [ref=e43] [cursor=pointer]:
+          - /url: /gift-cards
+    - generic [ref=e45]:
+      - heading "Shopping cart" [level=1] [ref=e47]
+      - generic [ref=e50]:
+        - table [ref=e51]:
+          - rowgroup [ref=e59]:
+            - row "Remove Product(s) Price Qty. Total" [ref=e60]:
+              - cell "Remove" [ref=e61]
+              - cell [ref=e62]
+              - cell "Product(s)" [ref=e63]
+              - cell "Price" [ref=e64]
+              - cell "Qty." [ref=e65]
+              - cell "Total" [ref=e66]
+          - rowgroup [ref=e67]:
+            - row "Picture of Computing and Internet Computing and Internet 10.00 2 20.00" [ref=e68]:
+              - cell [ref=e69]:
+                - checkbox [ref=e70]
+              - cell "Picture of Computing and Internet" [ref=e71]:
+                - img "Picture of Computing and Internet" [ref=e72]
+              - cell "Computing and Internet" [ref=e73]:
+                - link "Computing and Internet" [ref=e74] [cursor=pointer]:
+                  - /url: /computing-and-internet
+              - cell "10.00" [ref=e75]
+              - cell "2" [ref=e76]:
+                - textbox [ref=e77]: "2"
+              - cell "20.00" [ref=e78]
+            - row "Picture of Health Book Health Book 10.00 4 40.00" [ref=e79]:
+              - cell [ref=e80]:
+                - checkbox [ref=e81]
+              - cell "Picture of Health Book" [ref=e82]:
+                - img "Picture of Health Book" [ref=e83]
+              - cell "Health Book" [ref=e84]:
+                - link "Health Book" [ref=e85] [cursor=pointer]:
+                  - /url: /health
+              - cell "10.00" [ref=e86]
+              - cell "4" [ref=e87]:
+                - textbox [ref=e88]: "4"
+              - cell "40.00" [ref=e89]
+        - generic [ref=e91]:
+          - button "Update shopping cart" [ref=e92] [cursor=pointer]
+          - button "Continue shopping" [ref=e93] [cursor=pointer]
+        - generic [ref=e94]:
+          - generic [ref=e95]:
+            - generic [ref=e96]:
+              - generic [ref=e97]:
+                - strong [ref=e99]: Discount Code
+                - generic [ref=e100]: Enter your coupon here
+                - generic [ref=e101]:
+                  - textbox [ref=e102]
+                  - button "Apply coupon" [ref=e103] [cursor=pointer]
+              - generic [ref=e104]:
+                - strong [ref=e106]: Gift Cards
+                - generic [ref=e107]: Enter gift card code
+                - generic [ref=e108]:
+                  - textbox [ref=e109]
+                  - button "Add gift card" [ref=e110] [cursor=pointer]
+            - generic [ref=e112]:
+              - strong [ref=e114]: Estimate shipping
+              - generic [ref=e115]: Enter your destination to get a shipping estimate
+              - generic [ref=e116]:
+                - generic [ref=e117]:
+                  - generic [ref=e118]: "Country:"
+                  - combobox "Country:" [ref=e119]:
+                    - option "Select country" [selected]
+                    - option "United States"
+                    - option "Canada"
+                    - option "Afghanistan"
+                    - option "Albania"
+                    - option "Algeria"
+                    - option "American Samoa"
+                    - option "Andorra"
+                    - option "Angola"
+                    - option "Anguilla"
+                    - option "Antarctica"
+                    - option "Antigua and Barbuda"
+                    - option "Argentina"
+                    - option "Armenia"
+                    - option "Aruba"
+                    - option "Australia"
+                    - option "Austria"
+                    - option "Azerbaijan"
+                    - option "Bahamas"
+                    - option "Bahrain"
+                    - option "Bangladesh"
+                    - option "Barbados"
+                    - option "Belarus"
+                    - option "Belgium"
+                    - option "Belize"
+                    - option "Benin"
+                    - option "Bermuda"
+                    - option "Bhutan"
+                    - option "Bolivia"
+                    - option "Bosnia and Herzegowina"
+                    - option "Botswana"
+                    - option "Bouvet Island"
+                    - option "Brazil"
+                    - option "British Indian Ocean Territory"
+                    - option "Brunei Darussalam"
+                    - option "Bulgaria"
+                    - option "Burkina Faso"
+                    - option "Burundi"
+                    - option "Cambodia"
+                    - option "Cameroon"
+                    - option "Cape Verde"
+                    - option "Cayman Islands"
+                    - option "Central African Republic"
+                    - option "Chad"
+                    - option "Chile"
+                    - option "China"
+                    - option "Christmas Island"
+                    - option "Cocos (Keeling) Islands"
+                    - option "Colombia"
+                    - option "Comoros"
+                    - option "Congo"
+                    - option "Cook Islands"
+                    - option "Costa Rica"
+                    - option "Cote D'Ivoire"
+                    - option "Croatia"
+                    - option "Cuba"
+                    - option "Cyprus"
+                    - option "Czech Republic"
+                    - option "Denmark"
+                    - option "Djibouti"
+                    - option "Dominica"
+                    - option "Dominican Republic"
+                    - option "Ecuador"
+                    - option "Egypt"
+                    - option "El Salvador"
+                    - option "Equatorial Guinea"
+                    - option "Eritrea"
+                    - option "Estonia"
+                    - option "Ethiopia"
+                    - option "Falkland Islands (Malvinas)"
+                    - option "Faroe Islands"
+                    - option "Fiji"
+                    - option "Finland"
+                    - option "France"
+                    - option "French Guiana"
+                    - option "French Polynesia"
+                    - option "French Southern Territories"
+                    - option "Gabon"
+                    - option "Gambia"
+                    - option "Georgia"
+                    - option "Germany"
+                    - option "Ghana"
+                    - option "Gibraltar"
+                    - option "Greece"
+                    - option "Greenland"
+                    - option "Grenada"
+                    - option "Guadeloupe"
+                    - option "Guam"
+                    - option "Guatemala"
+                    - option "Guinea"
+                    - option "Guinea-bissau"
+                    - option "Guyana"
+                    - option "Haiti"
+                    - option "Heard and Mc Donald Islands"
+                    - option "Honduras"
+                    - option "Hong Kong"
+                    - option "Hungary"
+                    - option "Iceland"
+                    - option "India"
+                    - option "Indonesia"
+                    - option "Iran (Islamic Republic of)"
+                    - option "Iraq"
+                    - option "Ireland"
+                    - option "Israel"
+                    - option "Italy"
+                    - option "Jamaica"
+                    - option "Japan"
+                    - option "Jordan"
+                    - option "Kazakhstan"
+                    - option "Kenya"
+                    - option "Kiribati"
+                    - option "Korea"
+                    - option "Korea, Democratic People's Republic of"
+                    - option "Kuwait"
+                    - option "Kyrgyzstan"
+                    - option "Lao People's Democratic Republic"
+                    - option "Latvia"
+                    - option "Lebanon"
+                    - option "Lesotho"
+                    - option "Liberia"
+                    - option "Libyan Arab Jamahiriya"
+                    - option "Liechtenstein"
+                    - option "Lithuania"
+                    - option "Luxembourg"
+                    - option "Macau"
+                    - option "Macedonia"
+                    - option "Madagascar"
+                    - option "Malawi"
+                    - option "Malaysia"
+                    - option "Maldives"
+                    - option "Mali"
+                    - option "Malta"
+                    - option "Marshall Islands"
+                    - option "Martinique"
+                    - option "Mauritania"
+                    - option "Mauritius"
+                    - option "Mayotte"
+                    - option "Mexico"
+                    - option "Micronesia"
+                    - option "Moldova"
+                    - option "Monaco"
+                    - option "Mongolia"
+                    - option "Montenegro"
+                    - option "Montserrat"
+                    - option "Morocco"
+                    - option "Mozambique"
+                    - option "Myanmar"
+                    - option "Namibia"
+                    - option "Nauru"
+                    - option "Nepal"
+                    - option "Netherlands"
+                    - option "Netherlands Antilles"
+                    - option "New Caledonia"
+                    - option "New Zealand"
+                    - option "Nicaragua"
+                    - option "Niger"
+                    - option "Nigeria"
+                    - option "Niue"
+                    - option "Norfolk Island"
+                    - option "Northern Mariana Islands"
+                    - option "Norway"
+                    - option "Oman"
+                    - option "Pakistan"
+                    - option "Palau"
+                    - option "Panama"
+                    - option "Papua New Guinea"
+                    - option "Paraguay"
+                    - option "Peru"
+                    - option "Philippines"
+                    - option "Pitcairn"
+                    - option "Poland"
+                    - option "Portugal"
+                    - option "Puerto Rico"
+                    - option "Qatar"
+                    - option "Reunion"
+                    - option "Romania"
+                    - option "Russia"
+                    - option "Rwanda"
+                    - option "Saint Kitts and Nevis"
+                    - option "Saint Lucia"
+                    - option "Saint Vincent and the Grenadines"
+                    - option "Samoa"
+                    - option "San Marino"
+                    - option "Sao Tome and Principe"
+                    - option "Saudi Arabia"
+                    - option "Senegal"
+                    - option "Serbia"
+                    - option "Seychelles"
+                    - option "Sierra Leone"
+                    - option "Singapore"
+                    - option "Slovakia (Slovak Republic)"
+                    - option "Slovenia"
+                    - option "Solomon Islands"
+                    - option "Somalia"
+                    - option "South Africa"
+                    - option "South Georgia & South Sandwich Islands"
+                    - option "Spain"
+                    - option "Sri Lanka"
+                    - option "St. Helena"
+                    - option "St. Pierre and Miquelon"
+                    - option "Sudan"
+                    - option "Suriname"
+                    - option "Svalbard and Jan Mayen Islands"
+                    - option "Swaziland"
+                    - option "Sweden"
+                    - option "Switzerland"
+                    - option "Syrian Arab Republic"
+                    - option "Taiwan"
+                    - option "Tajikistan"
+                    - option "Tanzania"
+                    - option "Thailand"
+                    - option "Togo"
+                    - option "Tokelau"
+                    - option "Tonga"
+                    - option "Trinidad and Tobago"
+                    - option "Tunisia"
+                    - option "Turkey"
+                    - option "Turkmenistan"
+                    - option "Turks and Caicos Islands"
+                    - option "Tuvalu"
+                    - option "Uganda"
+                    - option "Ukraine"
+                    - option "United Arab Emirates"
+                    - option "United Kingdom"
+                    - option "United States minor outlying islands"
+                    - option "Uruguay"
+                    - option "Uzbekistan"
+                    - option "Vanuatu"
+                    - option "Vatican City State (Holy See)"
+                    - option "Venezuela"
+                    - option "Viet Nam"
+                    - option "Virgin Islands (British)"
+                    - option "Virgin Islands (U.S.)"
+                    - option "Wallis and Futuna Islands"
+                    - option "Western Sahara"
+                    - option "Yemen"
+                    - option "Zambia"
+                    - option "Zimbabwe"
+                  - text: "*"
+                - generic [ref=e120]:
+                  - generic [ref=e121]: "State / province:"
+                  - combobox "State / province:" [ref=e122]:
+                    - option "Other (Non US)" [selected]
+                - generic [ref=e123]:
+                  - generic [ref=e124]: "Zip / postal code:"
+                  - textbox "Zip / postal code:" [ref=e125]
+                - button "Estimate shipping" [ref=e127] [cursor=pointer]
+          - generic [ref=e128]:
+            - table [ref=e130]:
+              - rowgroup [ref=e131]:
+                - 'row "Sub-Total: 60.00" [ref=e132]':
+                  - cell "Sub-Total:" [ref=e133]
+                  - cell "60.00" [ref=e134]:
+                    - generic [ref=e135]: "60.00"
+                - 'row "Shipping: 0.00" [ref=e136]':
+                  - cell "Shipping:" [ref=e137]
+                  - cell "0.00" [ref=e138]:
+                    - generic [ref=e139]: "0.00"
+                - 'row "Tax: 0.00" [ref=e140]':
+                  - cell "Tax:" [ref=e141]
+                  - cell "0.00" [ref=e142]:
+                    - generic [ref=e143]: "0.00"
+                - 'row "Total: 60.00" [ref=e144]':
+                  - cell "Total:" [ref=e145]
+                  - cell "60.00" [ref=e146]:
+                    - strong [ref=e149]: "60.00"
+            - generic [ref=e150]:
+              - checkbox [ref=e151]
+              - text: I agree with the terms of service and I adhere to them unconditionally (read)
+            - button "Checkout" [ref=e153] [cursor=pointer]
+  - generic [ref=e155]:
+    - generic [ref=e156]:
+      - generic [ref=e157]:
+        - heading "Information" [level=3] [ref=e158]
+        - list [ref=e159]:
+          - listitem [ref=e160]:
+            - link "Sitemap" [ref=e161] [cursor=pointer]:
+              - /url: /sitemap
+          - listitem [ref=e162]:
+            - link "Shipping & Returns" [ref=e163] [cursor=pointer]:
+              - /url: /shipping-returns
+          - listitem [ref=e164]:
+            - link "Privacy Notice" [ref=e165] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=e166]:
+            - link "Conditions of Use" [ref=e167] [cursor=pointer]:
+              - /url: /conditions-of-use
+          - listitem [ref=e168]:
+            - link "About us" [ref=e169] [cursor=pointer]:
+              - /url: /about-us
+          - listitem [ref=e170]:
+            - link "Contact us" [ref=e171] [cursor=pointer]:
+              - /url: /contactus
+      - generic [ref=e172]:
+        - heading "Customer service" [level=3] [ref=e173]
+        - list [ref=e174]:
+          - listitem [ref=e175]:
+            - link "Search" [ref=e176] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=e177]:
+            - link "News" [ref=e178] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=e179]:
+            - link "Blog" [ref=e180] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e181]:
+            - link "Recently viewed products" [ref=e182] [cursor=pointer]:
+              - /url: /recentlyviewedproducts
+          - listitem [ref=e183]:
+            - link "Compare products list" [ref=e184] [cursor=pointer]:
+              - /url: /compareproducts
+          - listitem [ref=e185]:
+            - link "New products" [ref=e186] [cursor=pointer]:
+              - /url: /newproducts
+      - generic [ref=e187]:
+        - heading "My account" [level=3] [ref=e188]
+        - list [ref=e189]:
+          - listitem [ref=e190]:
+            - link "My account" [ref=e191] [cursor=pointer]:
+              - /url: /customer/info
+          - listitem [ref=e192]:
+            - link "Orders" [ref=e193] [cursor=pointer]:
+              - /url: /customer/orders
+          - listitem [ref=e194]:
+            - link "Addresses" [ref=e195] [cursor=pointer]:
+              - /url: /customer/addresses
+          - listitem [ref=e196]:
+            - link "Shopping cart" [ref=e197] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=e198]:
+            - link "Wishlist" [ref=e199] [cursor=pointer]:
+              - /url: /wishlist
+      - generic [ref=e200]:
+        - heading "Follow us" [level=3] [ref=e201]
+        - list [ref=e202]:
+          - listitem [ref=e203]:
+            - link "Facebook" [ref=e204] [cursor=pointer]:
+              - /url: http://www.facebook.com/nopCommerce
+          - listitem [ref=e205]:
+            - link "Twitter" [ref=e206] [cursor=pointer]:
+              - /url: https://twitter.com/nopCommerce
+          - listitem [ref=e207]:
+            - link "RSS" [ref=e208] [cursor=pointer]:
+              - /url: /news/rss/1
+          - listitem [ref=e209]:
+            - link "YouTube" [ref=e210] [cursor=pointer]:
+              - /url: http://www.youtube.com/user/nopCommerce
+          - listitem [ref=e211]:
+            - link "Google+" [ref=e212] [cursor=pointer]:
+              - /url: https://plus.google.com/+nopcommerce
+    - generic [ref=e213]:
+      - text: Powered by
+      - link "nopCommerce" [ref=e214] [cursor=pointer]:
+        - /url: http://www.nopcommerce.com/
+    - generic [ref=e215]: Copyright © 2025 Tricentis Demo Web Shop. All rights reserved.
+```

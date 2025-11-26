@@ -1,0 +1,300 @@
+# Page snapshot
+
+```yaml
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]:
+      - link "Tricentis Demo Web Shop" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "Tricentis Demo Web Shop" [ref=e7]
+      - list [ref=e10]:
+        - listitem [ref=e11]:
+          - link "danbbbbbb98171@gmail.com" [ref=e12] [cursor=pointer]:
+            - /url: /customer/info
+        - listitem [ref=e13]:
+          - link "Log out" [ref=e14] [cursor=pointer]:
+            - /url: /logout
+        - listitem [ref=e15]:
+          - link "Shopping cart (0)" [ref=e16] [cursor=pointer]:
+            - /url: /cart
+            - generic [ref=e17]: Shopping cart
+            - generic [ref=e18]: (0)
+        - listitem [ref=e19]:
+          - link "Wishlist (0)" [ref=e20] [cursor=pointer]:
+            - /url: /wishlist
+            - generic [ref=e21]: Wishlist
+            - generic [ref=e22]: (0)
+      - generic [ref=e24]:
+        - status [ref=e25]
+        - textbox [ref=e26]: Search store
+        - button "Search" [ref=e27] [cursor=pointer]
+    - list [ref=e29]:
+      - listitem [ref=e30]:
+        - link "Books" [ref=e31] [cursor=pointer]:
+          - /url: /books
+      - listitem [ref=e33]:
+        - link "Computers" [ref=e34] [cursor=pointer]:
+          - /url: /computers
+      - listitem [ref=e35]:
+        - link "Electronics" [ref=e36] [cursor=pointer]:
+          - /url: /electronics
+      - listitem [ref=e37]:
+        - link "Apparel & Shoes" [ref=e38] [cursor=pointer]:
+          - /url: /apparel-shoes
+      - listitem [ref=e39]:
+        - link "Digital downloads" [ref=e40] [cursor=pointer]:
+          - /url: /digital-downloads
+      - listitem [ref=e41]:
+        - link "Jewelry" [ref=e42] [cursor=pointer]:
+          - /url: /jewelry
+      - listitem [ref=e43]:
+        - link "Gift Cards" [ref=e44] [cursor=pointer]:
+          - /url: /gift-cards
+    - generic:
+      - generic [ref=e45]:
+        - generic [ref=e46]:
+          - strong [ref=e48]: Categories
+          - list [ref=e50]:
+            - listitem [ref=e51]:
+              - link "Books" [ref=e52] [cursor=pointer]:
+                - /url: /books
+            - listitem [ref=e53]:
+              - link "Computers" [ref=e54] [cursor=pointer]:
+                - /url: /computers
+            - listitem [ref=e55]:
+              - link "Electronics" [ref=e56] [cursor=pointer]:
+                - /url: /electronics
+            - listitem [ref=e57]:
+              - link "Apparel & Shoes" [ref=e58] [cursor=pointer]:
+                - /url: /apparel-shoes
+            - listitem [ref=e59]:
+              - link "Digital downloads" [ref=e60] [cursor=pointer]:
+                - /url: /digital-downloads
+            - listitem [ref=e61]:
+              - link "Jewelry" [ref=e62] [cursor=pointer]:
+                - /url: /jewelry
+            - listitem [ref=e63]:
+              - link "Gift Cards" [ref=e64] [cursor=pointer]:
+                - /url: /gift-cards
+        - generic [ref=e65]:
+          - strong [ref=e67]: Manufacturers
+          - list [ref=e69]:
+            - listitem [ref=e70]:
+              - link "Tricentis" [ref=e71] [cursor=pointer]:
+                - /url: /tricentis
+        - generic [ref=e72]:
+          - strong [ref=e74]: Newsletter
+          - generic [ref=e76]:
+            - text: "Sign up for our newsletter:"
+            - textbox [ref=e78]
+            - button "Subscribe" [ref=e80] [cursor=pointer]
+      - generic [ref=e81]:
+        - list [ref=e83]:
+          - listitem [ref=e84]:
+            - link "Home" [ref=e85] [cursor=pointer]:
+              - /url: /
+            - text: /
+          - listitem [ref=e86]:
+            - strong [ref=e87]: Books
+        - generic [ref=e88]:
+          - heading "Books" [level=1] [ref=e90]
+          - generic [ref=e91]:
+            - generic [ref=e92]:
+              - generic [ref=e93]:
+                - text: View as
+                - combobox [ref=e94]:
+                  - option "Grid" [selected]
+                  - option "List"
+              - generic [ref=e95]:
+                - text: Sort by
+                - combobox [ref=e96]:
+                  - option "Position" [selected]
+                  - 'option "Name: A to Z"'
+                  - 'option "Name: Z to A"'
+                  - 'option "Price: Low to High"'
+                  - 'option "Price: High to Low"'
+                  - option "Created on"
+              - generic [ref=e97]:
+                - text: Display
+                - combobox [ref=e98]:
+                  - option "4"
+                  - option "8" [selected]
+                  - option "12"
+                - text: per page
+            - generic [ref=e100]:
+              - strong [ref=e102]: Filter by price
+              - list [ref=e104]:
+                - listitem [ref=e105]:
+                  - link "Under 25.00" [ref=e106] [cursor=pointer]:
+                    - /url: https://demowebshop.tricentis.com/books?price=-25
+                - listitem [ref=e107]:
+                  - link "25.00 - 50.00" [ref=e108] [cursor=pointer]:
+                    - /url: https://demowebshop.tricentis.com/books?price=25-50
+                - listitem [ref=e109]:
+                  - link "Over 50.00" [ref=e110] [cursor=pointer]:
+                    - /url: https://demowebshop.tricentis.com/books?price=50-
+            - generic [ref=e111]:
+              - generic [ref=e113]:
+                - link "Picture of Computing and Internet" [ref=e115] [cursor=pointer]:
+                  - /url: /computing-and-internet
+                  - img "Picture of Computing and Internet"
+                - generic [ref=e116]:
+                  - heading "Computing and Internet" [level=2] [ref=e117]:
+                    - link "Computing and Internet" [ref=e118] [cursor=pointer]:
+                      - /url: /computing-and-internet
+                  - generic "1542 review(s)" [ref=e119]
+                  - generic [ref=e122]:
+                    - generic [ref=e123]:
+                      - generic [ref=e124]: "30.00"
+                      - generic [ref=e125]: "10.00"
+                    - button "Add to cart" [ref=e127] [cursor=pointer]
+              - generic [ref=e129]:
+                - link "Picture of Copy of Computing and Internet EX" [ref=e131] [cursor=pointer]:
+                  - /url: /copy-of-computing-and-internet
+                  - img "Picture of Copy of Computing and Internet EX"
+                - generic [ref=e132]:
+                  - heading "Copy of Computing and Internet EX" [level=2] [ref=e133]:
+                    - link "Copy of Computing and Internet EX" [ref=e134] [cursor=pointer]:
+                      - /url: /copy-of-computing-and-internet
+                  - generic "360 review(s)" [ref=e135]
+                  - generic [ref=e139]:
+                    - generic [ref=e140]: "30.00"
+                    - generic [ref=e141]: "10.00"
+              - generic [ref=e143]:
+                - link "Picture of Fiction" [ref=e145] [cursor=pointer]:
+                  - /url: /fiction
+                  - img "Picture of Fiction"
+                - generic [ref=e146]:
+                  - heading "Fiction" [level=2] [ref=e147]:
+                    - link "Fiction" [ref=e148] [cursor=pointer]:
+                      - /url: /fiction
+                  - generic "629 review(s)" [ref=e149]
+                  - generic [ref=e152]:
+                    - generic [ref=e153]:
+                      - generic [ref=e154]: "35.00"
+                      - generic [ref=e155]: "24.00"
+                    - button "Add to cart" [ref=e157] [cursor=pointer]
+              - generic [ref=e159]:
+                - link "Picture of Fiction EX" [ref=e161] [cursor=pointer]:
+                  - /url: /fiction-ex
+                  - img "Picture of Fiction EX"
+                - generic [ref=e162]:
+                  - heading "Fiction EX" [level=2] [ref=e163]:
+                    - link "Fiction EX" [ref=e164] [cursor=pointer]:
+                      - /url: /fiction-ex
+                  - generic "396 review(s)" [ref=e165]
+                  - generic [ref=e169]:
+                    - generic [ref=e170]: "35.00"
+                    - generic [ref=e171]: "24.00"
+              - generic [ref=e173]:
+                - link "Picture of Health Book" [ref=e175] [cursor=pointer]:
+                  - /url: /health
+                  - img "Picture of Health Book"
+                - generic [ref=e176]:
+                  - heading "Health Book" [level=2] [ref=e177]:
+                    - link "Health Book" [ref=e178] [cursor=pointer]:
+                      - /url: /health
+                  - generic "485 review(s)" [ref=e179]
+                  - generic [ref=e182]:
+                    - generic [ref=e183]:
+                      - generic [ref=e184]: "27.00"
+                      - generic [ref=e185]: "10.00"
+                    - button "Add to cart" [ref=e187] [cursor=pointer]
+              - generic [ref=e189]:
+                - link "Picture of Science" [ref=e191] [cursor=pointer]:
+                  - /url: /science
+                  - img "Picture of Science"
+                - generic [ref=e192]:
+                  - heading "Science" [level=2] [ref=e193]:
+                    - link "Science" [ref=e194] [cursor=pointer]:
+                      - /url: /science
+                  - generic "231 review(s)" [ref=e195]
+                  - generic [ref=e199]:
+                    - generic [ref=e200]: "67.00"
+                    - generic [ref=e201]: "51.00"
+  - generic [ref=e202]:
+    - generic [ref=e203]:
+      - generic [ref=e204]:
+        - heading "Information" [level=3] [ref=e205]
+        - list [ref=e206]:
+          - listitem [ref=e207]:
+            - link "Sitemap" [ref=e208] [cursor=pointer]:
+              - /url: /sitemap
+          - listitem [ref=e209]:
+            - link "Shipping & Returns" [ref=e210] [cursor=pointer]:
+              - /url: /shipping-returns
+          - listitem [ref=e211]:
+            - link "Privacy Notice" [ref=e212] [cursor=pointer]:
+              - /url: /privacy-policy
+          - listitem [ref=e213]:
+            - link "Conditions of Use" [ref=e214] [cursor=pointer]:
+              - /url: /conditions-of-use
+          - listitem [ref=e215]:
+            - link "About us" [ref=e216] [cursor=pointer]:
+              - /url: /about-us
+          - listitem [ref=e217]:
+            - link "Contact us" [ref=e218] [cursor=pointer]:
+              - /url: /contactus
+      - generic [ref=e219]:
+        - heading "Customer service" [level=3] [ref=e220]
+        - list [ref=e221]:
+          - listitem [ref=e222]:
+            - link "Search" [ref=e223] [cursor=pointer]:
+              - /url: /search
+          - listitem [ref=e224]:
+            - link "News" [ref=e225] [cursor=pointer]:
+              - /url: /news
+          - listitem [ref=e226]:
+            - link "Blog" [ref=e227] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e228]:
+            - link "Recently viewed products" [ref=e229] [cursor=pointer]:
+              - /url: /recentlyviewedproducts
+          - listitem [ref=e230]:
+            - link "Compare products list" [ref=e231] [cursor=pointer]:
+              - /url: /compareproducts
+          - listitem [ref=e232]:
+            - link "New products" [ref=e233] [cursor=pointer]:
+              - /url: /newproducts
+      - generic [ref=e234]:
+        - heading "My account" [level=3] [ref=e235]
+        - list [ref=e236]:
+          - listitem [ref=e237]:
+            - link "My account" [ref=e238] [cursor=pointer]:
+              - /url: /customer/info
+          - listitem [ref=e239]:
+            - link "Orders" [ref=e240] [cursor=pointer]:
+              - /url: /customer/orders
+          - listitem [ref=e241]:
+            - link "Addresses" [ref=e242] [cursor=pointer]:
+              - /url: /customer/addresses
+          - listitem [ref=e243]:
+            - link "Shopping cart" [ref=e244] [cursor=pointer]:
+              - /url: /cart
+          - listitem [ref=e245]:
+            - link "Wishlist" [ref=e246] [cursor=pointer]:
+              - /url: /wishlist
+      - generic [ref=e247]:
+        - heading "Follow us" [level=3] [ref=e248]
+        - list [ref=e249]:
+          - listitem [ref=e250]:
+            - link "Facebook" [ref=e251] [cursor=pointer]:
+              - /url: http://www.facebook.com/nopCommerce
+          - listitem [ref=e252]:
+            - link "Twitter" [ref=e253] [cursor=pointer]:
+              - /url: https://twitter.com/nopCommerce
+          - listitem [ref=e254]:
+            - link "RSS" [ref=e255] [cursor=pointer]:
+              - /url: /news/rss/1
+          - listitem [ref=e256]:
+            - link "YouTube" [ref=e257] [cursor=pointer]:
+              - /url: http://www.youtube.com/user/nopCommerce
+          - listitem [ref=e258]:
+            - link "Google+" [ref=e259] [cursor=pointer]:
+              - /url: https://plus.google.com/+nopcommerce
+    - generic [ref=e260]:
+      - text: Powered by
+      - link "nopCommerce" [ref=e261] [cursor=pointer]:
+        - /url: http://www.nopcommerce.com/
+    - generic [ref=e262]: Copyright © 2025 Tricentis Demo Web Shop. All rights reserved.
+```

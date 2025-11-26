@@ -1,0 +1,6 @@
+male
+$25 Virtual Gift Card
+Test email- Kassandra.Mitchell@hotmail.com
+default mail Kassandra.Mitchell@hotmail.com
+checkout page email- Dean.Corwin-Christiansen67@hotmail.com
+The default value:Other (Non US)

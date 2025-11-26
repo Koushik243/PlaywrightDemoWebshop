@@ -1,0 +1,15 @@
+[
+  'Ora_Leannon@gmail.com',
+  'Isom.Harber87@yahoo.com',
+  'Irving23@gmail.com',
+  'Kelsie.Feil91@gmail.com',
+  'Alysha_Terry@yahoo.com'
+]
+{
+  email1: 'Ora_Leannon@gmail.com',
+  email2: 'Isom.Harber87@yahoo.com',
+  email3: 'Irving23@gmail.com',
+  email4: 'Kelsie.Feil91@gmail.com',
+  email5: 'Alysha_Terry@yahoo.com'
+}
+{"email1":"Ora_Leannon@gmail.com","email2":"Isom.Harber87@yahoo.com","email3":"Irving23@gmail.com","email4":"Kelsie.Feil91@gmail.com","email5":"Alysha_Terry@yahoo.com"}

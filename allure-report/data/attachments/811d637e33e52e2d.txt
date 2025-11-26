@@ -1,0 +1,6 @@
+male
+$25 Virtual Gift Card
+Test email- Cordie_Mayer@yahoo.com
+default mail Cordie_Mayer@yahoo.com
+checkout page email- Cary.Braun@yahoo.com
+The default value:Other (Non US)

@@ -1,0 +1,16 @@
+[
+  'Hollie22@yahoo.com',
+  'Gerhard_Bernier53@yahoo.com',
+  'Avis14@yahoo.com',
+  'Dale72@gmail.com',
+  'Arden_Wunsch83@yahoo.com'
+]
+{
+  email1: 'Hollie22@yahoo.com',
+  email2: 'Gerhard_Bernier53@yahoo.com',
+  email3: 'Avis14@yahoo.com',
+  email4: 'Dale72@gmail.com',
+  email5: 'Arden_Wunsch83@yahoo.com'
+}
+{"email1":"Hollie22@yahoo.com","email2":"Gerhard_Bernier53@yahoo.com","email3":"Avis14@yahoo.com","email4":"Dale72@gmail.com","email5":"Arden_Wunsch83@yahoo.com"}
+Dale72@gmail.com

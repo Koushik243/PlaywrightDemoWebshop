@@ -1,0 +1,8 @@
+{
+    "emailLocator": "input#Email",
+    "passwordLocator": "input#Password",
+    "LoginbtnLocator": "input.button-1.login-button",
+    "searchbar": "input#small-searchterms",
+    "searchbtn": "input[type='submit']",
+    "Logoutbtn": ".ico-logout"
+}

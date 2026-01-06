@@ -4,12 +4,14 @@ import deleteBook from "../testdata/bookToBeRemoved.json";
 import { BasePage } from "../pages/BasePage";
 //import { BooksPage } from "../pages/BooksPage";
 import { ShoppingCartPage } from "../pages/ShoppingCartPage";
+import mysql from "mysql2/promise";
 
 
 test("User Registration to Placing the Order", async ({basePage, registerPage, homePage, booksPgae, shoppingCartPage, checkOutPage,confirmOrderPage }) => {
     await basePage.gotoPage('/');
     await homePage.clickRegisterBtn();
     await registerPage.registerAction();
+    //await registerPage.sqlValidation();
     await homePage.header(ProductDetails.productSelection);
     await booksPgae.productSelectAction();
     await homePage.clickCartBtn();

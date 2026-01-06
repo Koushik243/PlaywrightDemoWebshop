@@ -1,7 +1,8 @@
-import { Page, Locator,} from "@playwright/test";
+import { Page, Locator,expect} from "@playwright/test";
 import { BasePage } from "./BasePage";
 import { fakerdata } from "../utils/Fakerdata";
 import RegistrationDetails from "../testdata/RegistrationDetails.json";
+import mysql from "mysql2/promise";
 
 export class RegisterPage extends BasePage {
     private readonly FirstName: Locator;
@@ -48,6 +49,25 @@ export class RegisterPage extends BasePage {
         await this.fillActions(this.confirmpassword, RegistrationDetails.Password);
         await this.clickActions(this.registerbtn);
         await this.clickActions(this.continuebtn);
+    }
+
+    async sqlValidation(){
+        const connection = await mysql.createConnection({
+            host : 'localhost',
+            user : 'QA_User',
+            password : 'QA_Password',
+            database : 'registration_DB'
+        })
+
+        const [rows] = await connection.execute(
+            'SELECT * From users WHERE email = ?',
+            [BasePage.registraionEmail]
+        )
+
+        expect((rows as any).length).toBe(1);
+        expect((rows as any)[0]).toBe(BasePage.registraionEmail);
+
+        await connection.end();
     }
 
     async randomRegisterAction(email:string) {

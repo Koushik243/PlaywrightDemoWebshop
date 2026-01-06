@@ -52,6 +52,7 @@ export class RegisterPage extends BasePage {
     }
 
     async sqlValidation(){
+        //sql validation
         const connection = await mysql.createConnection({
             host : 'localhost',
             user : 'QA_User',
